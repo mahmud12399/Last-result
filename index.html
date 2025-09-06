@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Turbo Service Baku - Turbocharger Performance</title>
+</head>
+<body>
+    
+
+         <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">
+                    <img src="./img/logo.jpg" alt="logo" style="width: 50px;  margin-bottom: -10px;  border-radius: 10px;">
+                </div>
+                <h1 class="first-logo">Turbo Service Baku</h1>
+            </div>
+           
+            <div class="nav-links">
+                <a href="#showcase" class="nav-link">Showcase</a>
+                <a href="#education" class="nav-link">Learn</a>
+                <a href="#calculator" class="nav-link">Calculator</a>
+                <a href="#database" class="nav-link">Database</a>
+                <a href="#diagrams" class="nav-link">Diagrams</a>
+                <a href="#job-application" class="nav-link">Application</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#showcase" class="mobile-link">Showcase</a>
+            <a href="#education" class="mobile-link">Learn</a>
+            <a href="#calculator" class="mobile-link">Calculator</a>
+            <a href="#database" class="mobile-link">Database</a>
+            <a href="#diagrams" class="mobile-link">Diagrams</a>
+            <a href="#job-application" class="mobile-link">Application</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Power Your <span class="text-red">Performance</span>
+            </h1>
+            <p class="hero-subtitle">
+                Explore the world of turbochargers with interactive tools, educational content, and performance calculators designed for automotive enthusiasts.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('showcase')">
+                    Explore Turbochargers
+                </button>
+                <button class="btn btn-outline" onclick="scrollToSection('education')">
+                    Start Learning
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+<section id="about" class="about section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Services</h2>
+      <p>Turbo Service Baku areas of activity:</p>
+    </div>
+
+    <div class="service-columns">
+      <ul>
+        <li> Turbocharger repair</li>
+        <li> Turbocharger diagnostics</li>
+        <li> Oil diagnostics</li>
+        <li> Sound diagnostics</li>
+        <li> Turbocharger regulation and adjustment</li>
+        <li> Vehicle diagnostics (especially turbo systems)</li>
+        <li> Truck turbocharger repair</li>
+        <li> Replacement of new housing parts</li>
+        <li> New turbo packaging</li>
+        <li> Truck diagnostics</li>
+        <li> Truck programming</li>
+        <li> Passenger car programming (sedan and SUV)</li>
+        <li> Hybrid turbocharger installation</li>
+        <li> Hybrid turbocharger repair and restoration</li>
+        <li> Turbocharger assembly and disassembly</li>
+        <li> Used and original turbochargers</li>
+        <li> New actuators and used (second-hand) actuators</li>
+        <li> Turbocharger adjustment sensors and other spare parts</li>
+      </ul>
+    </div>
+
+    <!-- Team photo -->
+    <div class="team-photo">
+      <img src="img/about_us.jpg" alt="Our Team" style="display: flex; margin: 20px auto; border-radius: 10px; max-width: 100%; height: auto;">
+    </div>
+  </div>
+</section>
+
+
+
+
+    <!-- Educational Content -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2>How Turbochargers Work</h2>
+                <p>Understanding the science behind forced induction</p>
+            </div>
+            <div class="education-content">
+                <div class="education-steps">
+                    <div class="step-card">
+                        <div class="step-header">
+                            <div class="step-number">1</div>
+                            <h3>Exhaust Gas Energy</h3>
+                        </div>
+                        <p>Hot exhaust gases from the engine spin the turbine wheel at extremely high speeds, typically 100,000+ RPM.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-header">
+                            <div class="step-number">2</div>
+                            <h3>Compressor Action</h3>
+                        </div>
+                        <p>The turbine wheel drives the compressor wheel, which draws in and compresses ambient air.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-header">
+                            <div class="step-number">3</div>
+                            <h3>Forced Induction</h3>
+                        </div>
+                        <p>Compressed air is forced into the engine, allowing more fuel to be burned and increasing power output.</p>
+                    </div>
+                </div>
+                <div class="education-image">
+                    <img src="./img/worker.jpg" alt="Turbocharger technical diagram">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Interactive Diagrams -->
+<section id="diagrams" class="diagrams">
+  <div class="container">
+    <div class="section-header">
+      <h2>More About Turbo</h2>
+      <p>Explore turbocharger components in detail</p>
+    </div>
+    <div class="diagrams-content">
+      <div class="diagram-main">
+        <div class="diagram-container">
+          <img id="mainImage" src="./img/cls_63.jpg" alt="Turbocharger component image">
+          <div class="hotspot hotspot-compressor" data-component="compressor"></div>
+          <div class="hotspot hotspot-turbine" data-component="turbine"></div>
+          <div class="hotspot hotspot-bearing" data-component="bearing"></div>
+        </div>
+      </div>
+      <div class="diagram-sidebar">
+        <div class="component-details">
+          <h3>Component Details</h3>
+          <div class="component-list">
+            <div class="component-item active" data-component="compressor">
+              <span class="component-icon">🌀</span>
+              <div>
+                <h4>Compressor Wheel</h4>
+                <p>Compresses intake air using centrifugal force</p>
+              </div>
+            </div>
+            <div class="component-item" data-component="turbine">
+              <span class="component-icon">🔥</span>
+              <div>
+                <h4>Turbine Wheel</h4>
+                <p>Driven by exhaust gases to power the compressor</p>
+              </div>
+            </div>
+            <div class="component-item" data-component="bearing">
+              <span class="component-icon">⚙️</span>
+              <div>
+                <h4>Bearing Housing</h4>
+                <p>Supports the rotating assembly with oil lubrication</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="selected-component" id="selectedComponent">
+          <h3>🌀 Compressor Wheel</h3>
+          <p>Compresses intake air using centrifugal force</p>
+          <span class="component-badge">Active Component</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Turbo Showcase -->
+    <section id="showcase" class="showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2>Turbocharger Showcase</h2>
+                <p>Discover different types of turbochargers and their applications</p>
+            </div>
+            <div class="turbo-grid" id="turboGrid">
+                <!-- Turbo cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Calculator -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <div class="section-header">
+                <h2>Performance Calculator</h2>
+                <p>Calculate airflow, pressure ratios, and estimate power output</p>
+            </div>
+            <div class="calculator-content">
+                <div class="calculator-inputs">
+                    <h3>Input Parameters</h3>
+                    <div class="input-group">
+                        <label for="displacement">Engine Displacement (L)</label>
+                        <input type="number" id="displacement" step="0.1" value="2.0">
+                    </div>
+                    <div class="input-group">
+                        <label for="rpm">Target RPM</label>
+                        <input type="number" id="rpm" step="100" value="6000">
+                    </div>
+                    <div class="input-group">
+                        <label for="boost">Boost Pressure (psi)</label>
+                        <input type="number" id="boost" step="0.5" value="15">
+                    </div>
+                    <div class="input-group">
+                        <label for="efficiency">Volumetric Efficiency (%)</label>
+                        <input type="number" id="efficiency" step="1" value="85">
+                    </div>
+                    <button class="btn btn-primary" onclick="calculatePerformance()">
+                        Calculate Performance
+                    </button>
+                </div>
+                <div class="calculator-results">
+                    <h3>Results</h3>
+                    <div class="results-content" id="resultsContent">
+                        <div class="no-results">
+                            <div class="no-results-icon">⚠️</div>
+                            <p>Enter parameters and click "Calculate Performance" to see results</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Turbo Database -->
+    <section id="database" class="database">
+        <div class="container">
+            <div class="section-header">
+                <h2>Turbocharger Database</h2>
+                <p>Here is some famous Turbocharges</p>
+            </div>
+            <div class="database-controls">
+                <input type="text" id="searchInput" placeholder="Search turbochargers..." class="search-input">
+                <select id="typeFilter" class="type-filter">
+                    <option value="">All Types</option>
+                    <option value="Ball Bearing">Ball Bearing</option>
+                    <option value="Journal Bearing">Journal Bearing</option>
+                    <option value="Twin Scroll">Twin Scroll</option>
+                    <option value="Variable Geometry">Variable Geometry</option>
+                    <option value="Single‑Scroll Turbocharger">Single‑Scroll Turbocharger</option>
+                    <option value="Twin charged">Twin charged</option>
+                    <option value="VTG Turbocharger">VTG Turbocharger</option>
+                </select>
+            </div>
+            <div class="database-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>Type</th>
+                            <th>Power Range</th>
+                            <th>A/R Ratio</th>
+                            <th>Bearing</th>
+                            <th>Car Models</th>
+                        </tr>
+                    </thead>
+                    <tbody id="databaseTableBody">
+                        <!-- Table rows will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- Job Application Section -->
+    <section id="job-application" class="job-application">
+        <div class="container">
+            <div class="section-header">
+                <h2>Join Our Team</h2>
+                <p>Apply for a position at Turbo Service Baku</p>
+            </div>
+            <div class="job-application-content">
+                <div class="job-info">
+                    <h3>Job Title:</h3>
+                    <p>We are looking for a man who can work in a team to join our team. If you have experience with turbochargers and a passion for automotive performance, we want to hear from you!</p>
+                    <div class="company-logo">
+                        <img src="./img/logo.jpg" alt="Company Logo">
+                        <span class="company-name">Turbo Service Baku</span>
+                    </div>
+                </div>
+                <form class="application-form" id="applicationForm">
+                    <div class="form-group">
+                        <label for="applicantName">Your Name <span class="required">*</span></label>
+                        <input type="text" id="applicantName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="applicantEmail">Your Email <span class="required">*</span></label>
+                        <input type="email" id="applicantEmail" required>   
+                    </div>
+                    <div class="form-group">
+                        <label for="applicantMessage">Your Message</label>
+                        <textarea id="applicantMessage" rows="4"></textarea>            
+                    </div>
+                    <button type="submit" class="form-submit">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="./img/logo.jpg" alt="logo" style="width: 40px; border-radius: 5px;">
+                        <h3>Turbo Service Baku</h3>
+                    </div>
+                    <p>Your comprehensive resource for turbocharger knowledge and tools.</p>
+                    <br>
+                    <p style="color: #c53030;">
+                    "Our success in collaborating with you is based on quality, which is our highest priority."
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Tools</h4>
+                    <a href="#calculator">Performance Calculator</a>
+                    <a href="#database">Turbo Database</a>
+                    <a href="#diagrams">Interactive Diagrams</a>
+                    <a href="#education">Educational Content</a>
+                    <a href="#showcase">Turbo Showcase</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links" style="display: flex; flex-direction: column;" >
+                        <a href="" aria-label="Number" style="font-size: medium; color: white;"> <p style="color: rgb(196, 40, 40);">Num:</p> 050 299 20 15</a>
+                        <hr>
+                        <a href="https://www.instagram.com/turboservisbaku/" aria-label="Instagram" style="font-size: medium; color: white;"><p style="color: rgb(196, 40, 40);">Inst:</p> @turboservicebaku</a>
+                        <hr>
+                        <a href="https://contacts.google.com/person/c7362438786623144059" aria-label="Gmail" style="font-size: medium; color: white;"><p style="color: rgb(196, 40, 40);">Mail:</p> sale.turbobaku@gmail.com</a>
+                        <hr>
+                        <a href="https://www.google.com/maps/place/Turbo+Service+Baku+MMC/@40.4227106,49.8022898,17.25z/data=!4m6!3m5!1s0x403087f0763f9699:0xa06d3a3a13d30139!8m2!3d40.4228902!4d49.8017963!16s%2Fg%2F11sy715z3r?entry=ttu&g_ep=EgoyMDI1MDcxMy4wIKXMDSoASAFQAw%3D%3D" aria-label="Creator" style="font-size: medium; color: white;"><p style="color: rgb(196, 40, 40);">Location:</p> Motel Service</a>
+                        <hr>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Turbo Service Baku. All rights reserved.</p>
+                <br>
+                <p>Designed by Mahmud Mahmudzade</p>
+            </div>
+        </div>
+    </footer>
+    
+
+
+    <script src="./app.js"></script>
+
+</body>
+</html>
